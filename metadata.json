@@ -1,0 +1,7 @@
+{
+  "name": "Copy of نظام المدرسة الذكية",
+  "description": "نظام إدارة مدرسية شامل مدعوم بالذكاء الاصطناعي",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
